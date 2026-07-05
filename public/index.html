@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-shapes">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <div class="container glass-panel">
+        
+        <!-- Toggle section -->
+        <div class="toggle-container">
+            <button id="toggle-login" class="toggle-btn active" onclick="switchTab('login')">Login</button>
+            <button id="toggle-register" class="toggle-btn" onclick="switchTab('register')">Register</button>
+            <div id="toggle-slider" class="slider"></div>
+        </div>
+
+        <div id="alert-box" class="alert hidden"></div>
+
+        <!-- Login Form -->
+        <form id="login-form" class="form-container active-form">
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Please login to your account</p>
+            <div class="input-group">
+                <input type="text" id="login-username" placeholder="Username" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="login-password" placeholder="Password" required>
+            </div>
+            <button type="submit" class="submit-btn" id="login-btn">
+                <span>Login</span>
+                <div class="spinner hidden"></div>
+            </button>
+        </form>
+
+        <!-- Register Form -->
+        <form id="register-form" class="form-container hidden">
+            <h2>Create Account</h2>
+            <p class="subtitle">Join us to get started</p>
+            <div class="input-group">
+                <input type="text" id="register-username" placeholder="Username" required autocomplete="off">
+            </div>
+            <div class="input-group">
+                <input type="password" id="register-password" placeholder="Password" required>
+            </div>
+            <button type="submit" class="submit-btn" id="register-btn">
+                <span>Register</span>
+                <div class="spinner hidden"></div>
+            </button>
+        </form>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

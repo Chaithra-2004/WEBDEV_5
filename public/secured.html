@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secured Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-shapes">
+        <div class="shape shape1" style="background: radial-gradient(circle, #10b981, #047857);"></div>
+        <div class="shape shape2" style="background: radial-gradient(circle, #3b82f6, #1e3a8a);"></div>
+        <div class="shape shape3" style="background: radial-gradient(circle, #8b5cf6, #4c1d95);"></div>
+    </div>
+
+    <div class="container glass-panel" style="max-width: 600px;">
+        
+        <div class="nav-header">
+            <h2>Dashboard</h2>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+
+        <div id="alert-box" class="alert hidden"></div>
+
+        <div id="loading" style="text-align: center; margin: 40px 0;">
+            <div class="spinner" style="border-top-color: var(--primary); width: 40px; height: 40px; margin: 0 auto; display: inline-block;"></div>
+            <p style="margin-top: 15px; color: var(--text-muted);">Authenticating session...</p>
+        </div>
+
+        <div id="dashboard-content" class="hidden">
+            <h3 id="welcome-message" style="color: var(--success); margin-bottom: 20px;"></h3>
+            
+            <p style="margin-bottom: 15px; color: var(--text-muted);">Here is the protected data that can only be viewed with a valid JWT token.</p>
+
+            <div class="dashboard-grid" id="data-container">
+                <!-- Data populated dynamically -->
+            </div>
+        </div>
+
+    </div>
+
+    <script src="secured.js"></script>
+</body>
+</html>
